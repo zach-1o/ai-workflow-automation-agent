@@ -1,0 +1,1 @@
+{"auto_post_threshold":0.75,"notes":"An invoice auto-posts only when it 3-way matches its purchase order (vendor, amount within the greater of 2% or $100) and no duplicate or missing-PO issue exists. Anything else is queued for human approval — nothing is posted on weak evidence.","tolerance_abs":100.0,"tolerance_pct":0.02}
